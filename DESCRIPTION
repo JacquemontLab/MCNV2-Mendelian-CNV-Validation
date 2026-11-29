@@ -1,0 +1,43 @@
+Package: MCNV2
+Type: Package
+Title: MCNV2 – Mendelian CNV Validation
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jacquemont", "Lab",
+      email = "mame.seynabou.diop@umontreal.ca",
+      role = c("aut", "cre")
+    )
+  )
+Description: Computes Mendelian Precision (MP), a proxy for copy number
+    variation (CNV) call precision based on Mendelian consistency in
+    parent-offspring trios. Provides a command-line interface for pipeline
+    integration and an interactive Shiny application to explore MP across
+    CNV types, size categories and quality metrics.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+LazyData: true
+Imports:
+        shiny,
+        shinydashboard,
+        shinyjs,
+        shinyBS,
+        shinybusy,
+        shinyWidgets,
+        fresh,
+        readr,
+        data.table,
+        DT,
+        ggplot2,
+        plotly,
+        dplyr,
+        tidyr,
+        stringr,
+        biomaRt,
+        patchwork,
+        reticulate,
+        arrow,
+        parallel,
+        datamods
+RoxygenNote: 7.3.3
